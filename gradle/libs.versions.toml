@@ -17,7 +17,8 @@ ksp = "2.2.10-2.0.2"
 lifecycleViewmodelNavigation3 = "2.10.0-alpha03"
 navigationCompose = "2.9.4"
 retrofit = "3.0.0"
-workRuntime = "2.9.1" # latest stable as of 2025
+workRuntime = "2.9.1"
+foundation = "1.9.1" # latest stable as of 2025
 
 
 [libraries]
@@ -52,6 +53,7 @@ kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutine
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutinesCore" }
 retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
 androidx-work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", version.ref = "workRuntime" }
+androidx-compose-foundation = { group = "androidx.compose.foundation", name = "foundation", version.ref = "foundation" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
